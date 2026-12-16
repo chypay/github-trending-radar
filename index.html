@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GitHub 趋势雷达 · Trending Radar</title>
+<style>
+  :root{
+    --bg:#080b12; --bg2:#0d1119; --card:#121824; --card2:#161d2b;
+    --border:#232c3d; --border2:#2d3850;
+    --text:#e8eef7; --muted:#8b97ab; --faint:#5d6980;
+    --gold:#f6c452; --gold2:#ffdd8a; --gold-dim:#7a5f22;
+    --up:#ff5b6e; --cyan:#3fd0c9;
+    --shadow:0 10px 40px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:radial-gradient(1200px 600px at 80% -10%,rgba(246,196,82,.08),transparent 60%),
+               radial-gradient(900px 500px at 0% 20%,rgba(63,208,201,.05),transparent 55%),
+               var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased;
+  }
+  .mono{font-variant-numeric:tabular-nums;font-family:"SF Mono",ui-monospace,"Cascadia Code",Consolas,monospace}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Header ---------- */
+  header{padding:46px 0 30px;position:relative}
+  .brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{
+    width:52px;height:52px;border-radius:14px;flex:0 0 auto;
+    background:linear-gradient(145deg,#2a2f1a,#141821);
+    border:1px solid var(--gold-dim);
+    display:grid;place-items:center;font-size:26px;
+    box-shadow:inset 0 0 22px rgba(246,196,82,.12);
+  }
+  h1{font-size:30px;font-weight:800;letter-spacing:-.5px;line-height:1.15}
+  h1 .g{background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:13.5px;margin-top:5px}
+  .hdr-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+  .live{display:inline-flex;align-items:center;gap:7px;color:var(--cyan);font-size:12px;font-weight:600;letter-spacing:.3px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(63,208,201,.5);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(63,208,201,.5)}70%{box-shadow:0 0 0 9px rgba(63,208,201,0)}100%{box-shadow:0 0 0 0 rgba(63,208,201,0)}}
+  .updated{color:var(--faint);font-size:12px}
+
+  /* ---------- Stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 26px}
+  .stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:14px;padding:16px 16px 14px;position:relative;overflow:hidden}
+  .stat::after{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);opacity:.6}
+  .stat .k{font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+  .stat .v{font-size:26px;font-weight:800;margin-top:4px;letter-spacing:-.5px}
+  .stat .v small{font-size:13px;font-weight:600;color:var(--faint);margin-left:2px}
+  .stat.hot .v{color:var(--gold)}
+
+  /* ---------- Controls ---------- */
+  .controls{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px;margin-bottom:22px;position:sticky;top:10px;z-index:20;backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+  .row1{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .search{flex:1;min-width:220px;position:relative}
+  .search input{
+    width:100%;background:var(--bg2);border:1px solid var(--border2);border-radius:10px;
+    color:var(--text);padding:11px 14px 11px 38px;font-size:14px;outline:none;transition:.2s;
+  }
+  .search input:focus{border-color:var(--gold-dim);box-shadow:0 0 0 3px rgba(246,196,82,.08)}
+  .search input::placeholder{color:var(--faint)}
+  .search .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:15px}
+  .sorts{display:flex;background:var(--bg2);border:1px solid var(--border2);border-radius:10px;padding:3px;gap:2px}
+  .sort{
+    padding:8px 14px;border-radius:7px;font-size:13px;font-weight:600;color:var(--muted);
+    cursor:pointer;border:none;background:transparent;transition:.18s;white-space:nowrap;
+  }
+  .sort:hover{color:var(--text)}
+  .sort.active{color:#1a1305;background:linear-gradient(135deg,var(--gold2),var(--gold));box-shadow:0 3px 12px rgba(246,196,82,.25)}
+  .toggle{display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--muted);font-size:13px;user-select:none;white-space:nowrap}
+  .toggle .sw{width:38px;height:21px;border-radius:20px;background:var(--border2);position:relative;transition:.2s}
+  .toggle .sw::after{content:"";position:absolute;width:15px;height:15px;border-radius:50%;background:var(--muted);top:3px;left:3px;transition:.2s}
+  .toggle.on .sw{background:var(--gold-dim)}
+  .toggle.on .sw::after{left:20px;background:var(--gold)}
+  .toggle.on{color:var(--gold)}
+  .row2{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:13px;padding-top:13px;border-top:1px solid var(--border)}
+  .row2 .lbl{font-size:12px;color:var(--faint);margin-right:2px}
+  .chip{font-size:12px;padding:5px 11px;border-radius:20px;border:1px solid var(--border2);background:transparent;color:var(--muted);cursor:pointer;transition:.18s}
+  .chip:hover{border-color:var(--gold-dim);color:var(--text)}
+  .chip.active{background:rgba(246,196,82,.12);border-color:var(--gold-dim);color:var(--gold2)}
+  .count{margin-left:auto;font-size:12px;color:var(--faint)}
+
+  /* ---------- Cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding-bottom:40px}
+  .card{
+    background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);
+    border-radius:15px;padding:17px 18px 15px;transition:.2s;position:relative;overflow:hidden;
+  }
+  .card:hover{border-color:var(--border2);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .card.horse::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--gold2),var(--gold-dim))}
+  .c-head{display:flex;align-items:flex-start;gap:11px}
+  .rank{
+    flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    font-size:13px;font-weight:800;background:var(--bg2);border:1px solid var(--border2);color:var(--muted);
+  }
+  .rank.top{color:#1a1305;background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:transparent}
+  .c-title{flex:1;min-width:0}
+  .repo{font-size:15.5px;font-weight:700;color:var(--text);text-decoration:none;word-break:break-all}
+  .repo .owner{color:var(--muted);font-weight:500}
+  .repo:hover{color:var(--gold2)}
+  .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+  .badge{font-size:10.5px;padding:2px 8px;border-radius:6px;background:var(--bg2);border:1px solid var(--border);color:var(--muted);white-space:nowrap}
+  .badge.cat{color:var(--cyan);border-color:rgba(63,208,201,.25);background:rgba(63,208,201,.07)}
+  .badge.horse{color:var(--gold);border-color:var(--gold-dim);background:rgba(246,196,82,.08)}
+  .lang{display:inline-flex;align-items:center;gap:5px}
+  .lang i{width:8px;height:8px;border-radius:50%;display:inline-block}
+  .desc{color:var(--muted);font-size:13px;margin:11px 0 13px;min-height:20px}
+
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .metric{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:9px 11px;transition:.25s}
+  .metric .mk{font-size:10.5px;color:var(--faint);display:flex;align-items:center;gap:4px}
+  .metric .mv{font-size:18px;font-weight:800;margin-top:3px;letter-spacing:-.3px}
+  .metric.primary{border-color:var(--gold);background:linear-gradient(145deg,rgba(246,196,82,.13),rgba(246,196,82,.03));box-shadow:0 0 0 1px rgba(246,196,82,.18),0 4px 18px rgba(246,196,82,.1)}
+  .metric.primary .mv{color:var(--gold)}
+  .metric.primary .mk{color:var(--gold2)}
+
+  .hl{margin-top:13px;padding:11px 13px;background:rgba(63,208,201,.035);border:1px solid rgba(63,208,201,.12);border-radius:10px}
+  .hl .hlt{font-size:10.5px;color:var(--cyan);font-weight:700;letter-spacing:.5px;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+  .hl ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+  .hl li{font-size:11.5px;color:var(--muted);padding-left:13px;position:relative;line-height:1.5}
+  .hl li::before{content:"";position:absolute;left:2px;top:7px;width:4px;height:4px;border-radius:50%;background:var(--cyan);opacity:.7}
+
+  .c-foot{display:flex;align-items:center;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+  .heat{flex:1;min-width:60px}
+  .heat .ht{font-size:10px;color:var(--faint);display:flex;justify-content:space-between;margin-bottom:4px}
+  .bar{height:4px;border-radius:4px;background:var(--border2);overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+  .avatars{display:flex}
+  .avatars img{width:20px;height:20px;border-radius:50%;border:2px solid var(--card);margin-left:-6px;background:var(--bg2)}
+  .avatars img:first-child{margin-left:0}
+  .btn{font-size:11.5px;font-weight:600;padding:7px 11px;border-radius:8px;cursor:pointer;border:1px solid var(--border2);background:var(--bg2);color:var(--muted);text-decoration:none;transition:.18s;white-space:nowrap}
+  .btn:hover{color:var(--text);border-color:var(--gold-dim)}
+  .btn.gold{color:#1a1305;background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:transparent}
+  .btn.gold:hover{filter:brightness(1.08)}
+  .btn.copied{color:var(--cyan);border-color:var(--cyan)}
+
+  .empty{grid-column:1/-1;text-align:center;padding:70px 20px;color:var(--muted)}
+  .empty .e-ic{font-size:44px;opacity:.4;margin-bottom:12px}
+
+  footer{border-top:1px solid var(--border);padding:22px 0 40px;text-align:center;color:var(--faint);font-size:12px;line-height:1.8}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--gold)}
+
+  @media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}}
+  @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:23px}.hdr-right{display:none}
+    .controls{position:static}.sort{flex:1;text-align:center;padding:8px 6px}.sorts{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">📡</div>
+      <div>
+        <h1>GitHub <span class="g">趋势雷达</span></h1>
+        <div class="sub">自动追踪飙升项目 · 1 日 / 7 日真实增速 · 早期黑马雷达</div>
+      </div>
+      <div class="hdr-right">
+        <span class="live"><span class="dot"></span>每日 09:00 自动更新</span>
+        <span class="updated" id="updated">加载中…</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="controls">
+    <div class="row1">
+      <div class="search"><span class="ic">🔍</span><input id="q" type="text" placeholder="搜索项目名、描述、技术栈…" autocomplete="off" /></div>
+      <div class="sorts" id="sorts">
+        <button class="sort active" data-sort="stars_1d">🔥 1 日增速</button>
+        <button class="sort" data-sort="stars_7d">📈 7 日增速</button>
+        <button class="sort" data-sort="total_stars">⭐ 总星标</button>
+      </div>
+      <div class="toggle" id="horseToggle"><span class="sw"></span>只看黑马</div>
+    </div>
+    <div class="row2" id="chips"><span class="lbl">分类</span></div>
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <footer>
+    数据源：GitHub Trending 官方榜单（Daily / Weekly）· 星标增速为 GitHub 真实统计<br />
+    由 <a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a> 提供数据 · 每日北京时间 09:00 自动刷新 · 0 元静态托管
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  const DATA = window.RADAR_DATA;
+  const $ = s => document.querySelector(s);
+  const fmt = n => n==null ? '—' : (n>=1000 ? (n/1000).toFixed(n>=10000?0:1)+'k' : ''+n);
+  const esc = s => (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  if(!DATA || !DATA.repos){
+    $('#updated').textContent='数据未加载';
+    $('#grid').innerHTML='<div class="empty"><div class="e-ic">📡</div>数据文件未就绪，请等待首次抓取完成。</div>';
+    return;
+  }
+
+  let state = { sort:'stars_1d', cat:'全部', q:'', horse:false };
+
+  // ---- stats ----
+  const s = DATA.stats;
+  $('#updated').textContent = '数据更新于 ' + DATA.generated_at_cn;
+  $('#stats').innerHTML = [
+    ['收录项目', fmt(s.total_repos), ''],
+    ['今日新增星标', fmt(s.total_stars_1d), 'hot'],
+    ['本周新增星标', fmt(s.total_stars_7d), ''],
+    ['早期黑马', fmt(s.dark_horses), 'hot'],
+    ['AI Agent', fmt(s.ai_agents), ''],
+  ].map(x=>`<div class="stat ${x[2]}"><div class="k">${x[0]}</div><div class="v mono">${x[1]}</div></div>`).join('');
+
+  // ---- chips ----
+  const cats = ['全部', ...Object.keys(s.categories||{})];
+  const chipsEl = $('#chips');
+  cats.forEach(c=>{
+    const b=document.createElement('button');
+    b.className='chip'+(c==='全部'?' active':'');
+    b.textContent=c;
+    b.onclick=()=>{state.cat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()};
+    chipsEl.appendChild(b);
+  });
+  const cnt=document.createElement('span');cnt.className='count';cnt.id='count';chipsEl.appendChild(cnt);
+
+  // ---- events ----
+  $('#q').addEventListener('input',e=>{state.q=e.target.value.trim().toLowerCase();render()});
+  document.querySelectorAll('.sort').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('.sort').forEach(x=>x.classList.toggle('active',x===b));
+    state.sort=b.dataset.sort;render();
+  });
+  $('#horseToggle').onclick=function(){state.horse=!state.horse;this.classList.toggle('on',state.horse);render()};
+
+  function metric(k,v){const val = v==null ? '—' : (k==='total_stars'?fmt(v):'+'+fmt(v));return `<div class="metric ${k===state.sort?'primary':''}"><div class="mk">${k==='stars_1d'?'🔥 1日':k==='stars_7d'?'📈 7日':'⭐ 总星标'}</div><div class="mv mono">${val}</div></div>`}
+
+  function card(r){
+    const badges=`<span class="badge cat">${esc(r.category)}</span>`+
+      (r.tags.length>1?`<span class="badge">${esc(r.tags[1])}</span>`:'')+
+      (r.is_dark_horse?'<span class="badge horse">⚡ 早期黑马</span>':'')+
+      `<span class="badge lang"><i style="background:${r.language_color}"></i>${esc(r.language)}</span>`;
+    const hl=(r.highlights&&r.highlights.length)?`<div class="hl"><div class="hlt">✦ 核心看点</div><ul>${r.highlights.map(h=>`<li>${esc(h)}</li>`).join('')}</ul></div>`:'';
+    const av=(r.avatars||[]).slice(0,4).map(u=>`<img src="${u}" loading="lazy" alt=""/>`).join('');
+    const nfmt=v=>v==null?'—':v.toLocaleString();
+    const txt=`【${r.full_name}】\n${r.description}\n⭐ 总星标 ${nfmt(r.total_stars)} ｜ 📈 7日 ${r.stars_7d==null?'—':'+'+nfmt(r.stars_7d)} ｜ 🔥 1日 ${r.stars_1d==null?'—':'+'+nfmt(r.stars_1d)}\n看点：\n${(r.highlights||[]).map(h=>'· '+h).join('\n')}\n${r.url}`;
+    return `<article class="card ${r.is_dark_horse?'horse':''}">
+      <div class="c-head">
+        <div class="rank ${r.rank<=3?'top':''}">${r.rank}</div>
+        <div class="c-title">
+          <a class="repo" href="${r.url}" target="_blank" rel="noopener"><span class="owner">${esc(r.owner)}/</span>${esc(r.name)}</a>
+          <div class="badges">${badges}</div>
+        </div>
+      </div>
+      <div class="desc">${esc(r.description)||'—'}</div>
+      <div class="metrics">${metric('stars_1d',r.stars_1d)}${metric('stars_7d',r.stars_7d)}${metric('total_stars',r.total_stars)}</div>
+      ${hl}
+      <div class="c-foot">
+        <div class="heat"><div class="ht"><span>热度</span><span class="mono">${r.hot_score}</span></div><div class="bar"><i style="width:${Math.max(4,r.hot_score)}%"></i></div></div>
+        <div class="avatars">${av}</div>
+        <button class="btn" data-copy="${encodeURIComponent(txt)}">复制</button>
+        <a class="btn gold" href="${r.url}" target="_blank" rel="noopener">打开 ↗</a>
+      </div>
+    </article>`;
+  }
+
+  function render(){
+    let list = DATA.repos.slice();
+    if(state.cat!=='全部') list=list.filter(r=>r.tags.includes(state.cat)||r.category===state.cat);
+    if(state.horse) list=list.filter(r=>r.is_dark_horse);
+    if(state.q){
+      const q=state.q;
+      list=list.filter(r=>[r.full_name,r.description,r.language,...r.tags].join(' ').toLowerCase().includes(q));
+    }
+    list.sort((a,b)=>(b[state.sort]-a[state.sort])||(b.total_stars-a.total_stars));
+    $('#count').textContent=`显示 ${list.length} / ${DATA.repos.length} 个项目`;
+    $('#grid').innerHTML = list.length ? list.map(card).join('')
+      : '<div class="empty"><div class="e-ic">🔍</div>没有符合条件的项目，换个筛选试试。</div>';
+    document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{
+      const t=decodeURIComponent(b.dataset.copy);
+      const done=()=>{const o=b.textContent;b.textContent='✓ 已复制';b.classList.add('copied');setTimeout(()=>{b.textContent=o;b.classList.remove('copied')},1600)};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(()=>fallback(t,done))}
+      else fallback(t,done);
+    });
+  }
+  function fallback(t,cb){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');cb()}catch(e){}document.body.removeChild(a)}
+
+  render();
+})();
+</script>
+</body>
+</html>
