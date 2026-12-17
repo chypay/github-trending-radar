@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:47:40.953965+00:00",
-  "generated_at_cn": "2026-12-17 14:47",
+  "generated_at": "2026-12-17T07:04:22.567651+00:00",
+  "generated_at_cn": "2026-12-17 15:04",
   "sources": [
     "GitHub Trending · Daily",
     "GitHub Trending · Weekly"
@@ -28,8 +28,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 18283,
-      "forks": 3141,
+      "total_stars": 18296,
+      "forks": 3142,
       "stars_1d": 2614,
       "stars_7d": 7756,
       "avatars": [
@@ -45,16 +45,14 @@
         "安全攻防"
       ],
       "category": "AI Agent",
-      "velocity": 14.3,
+      "velocity": 14.29,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "> Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.",
-        "[Full per-challenge index, attack-class matrix, and LangSmith traces](benchmark/results/README.md)",
-        "[Comparison vs other AI pentest agents (Strix, PentestGPT, MAPTA, Cyber-AutoAgent, XBOW commercial, …)](docs/benchmark-comparison.md)"
+        "Autonomous Hacking Agent for Red Team"
       ],
       "rank": 1,
-      "observed_delta": 1051
+      "observed_delta": 1618
     },
     {
       "full_name": "heygen-com/hyperframes",
@@ -64,8 +62,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 109025,
-      "forks": 10161,
+      "total_stars": 109049,
+      "forks": 10163,
       "stars_1d": 2118,
       "stars_7d": null,
       "avatars": [
@@ -85,14 +83,10 @@
       "is_dark_horse": false,
       "hot_score": 100,
       "highlights": [
-        "| | Best for | Start |",
-        "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no proprietary timeline format.",
-        "Agent-friendly: agents already write HTML, and the CLI is non-interactive by default.",
-        "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering.",
-        "No build step: an index.html composition plays as-is and can be previewed directly in the browser."
+        "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
       ],
       "rank": 2,
-      "observed_delta": 1176
+      "observed_delta": 1749
     },
     {
       "full_name": "mattpocock/skills",
@@ -102,7 +96,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "total_stars": 349968,
+      "total_stars": 349981,
       "forks": 29681,
       "stars_1d": 1313,
       "stars_7d": null,
@@ -120,14 +114,10 @@
       "is_dark_horse": false,
       "hot_score": 100,
       "highlights": [
-        "My agent skills that I use every day to do real engineering - not vibe coding.",
-        "Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)",
-        "Ask you what labels you apply to tickets when you triage them (/triage uses labels)",
-        "Ask you where you want to save any docs we create",
-        "[/grill-me](./skills/productivity/grill-me/SKILL.md) - for non-code uses"
+        "Skills for Real Engineers. Straight from my .agents directory."
       ],
       "rank": 3,
-      "observed_delta": 943
+      "observed_delta": 1337
     },
     {
       "full_name": "horizon-rust/horizon",
@@ -137,7 +127,7 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 14958,
+      "total_stars": 14965,
       "forks": 2520,
       "stars_1d": 1040,
       "stars_7d": null,
@@ -155,14 +145,10 @@
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "Play on existing worlds and servers.",
-        "Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.",
-        "Multiplayer: play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.",
-        "Beyond vanilla: terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.",
-        "Dedicated server: Server software for high performance, low memory usage, and near instant startup. See [the server benchmark](docs/performance/server-benchmarks.md)."
+        "Minecraft 26.3 rewritten in Rust."
       ],
       "rank": 4,
-      "observed_delta": 454
+      "observed_delta": 734
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -172,8 +158,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 2742,
-      "forks": 297,
+      "total_stars": 2751,
+      "forks": 298,
       "stars_1d": 825,
       "stars_7d": null,
       "avatars": [
@@ -186,18 +172,14 @@
       "in_weekly": false,
       "tags": [],
       "category": "其他",
-      "velocity": 30.09,
+      "velocity": 29.99,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.",
-        "Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use.",
-        "Starts from a local cache, then syncs live over the Teams realtime socket.",
-        "Never sees your password. The Microsoft session stays in the sign-in browser profile; Google Calendar refresh tokens go to the OS keyring.",
-        "Pin order, chat folders, hidden teams, Muted and Meeting chats sections"
+        "A fast, native Microsoft Teams chat client."
       ],
       "rank": 5,
-      "observed_delta": 477
+      "observed_delta": 710
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -207,8 +189,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "language_color": "#e34c26",
-      "total_stars": 71639,
-      "forks": 7048,
+      "total_stars": 71652,
+      "forks": 7049,
       "stars_1d": 753,
       "stars_7d": null,
       "avatars": [
@@ -228,14 +210,10 @@
       "is_dark_horse": false,
       "hot_score": 99.5,
       "highlights": [
-        "from vibe coding to agentic engineering - practice makes claude perfect",
-        "[RPI](development-workflows/rpi/rpi-workflow.md) [![Implemented](!/tags/implemented.svg)](development-workflows/rpi/rpi-workflow.md)",
-        "[Ralph Wiggum Loop](https://www.youtube.com/watch?v=eAtvoGlpeRU) [![Implemented](!/tags/implemented.svg)](https://github.com/shanraisshan/ralph-wiggum-self-evolving-loop)",
-        "[Andrej Karpathy (Founding Member, OpenAI) Workflow](https://x.com/karpathy/status/2015883857489522876)",
-        "[Peter Steinberger (Creator of OpenClaw) Workflow](https://youtu.be/8lF7HmQ_RgY?t=2582)"
+        "from vibe coding to agentic engineering - practice makes claude perfect"
       ],
       "rank": 6,
-      "observed_delta": 908
+      "observed_delta": null
     },
     {
       "full_name": "openai/plugins",
@@ -245,7 +223,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "total_stars": 10440,
+      "total_stars": 10449,
       "forks": 1282,
       "stars_1d": 620,
       "stars_7d": 907,
@@ -259,18 +237,14 @@
       "in_weekly": true,
       "tags": [],
       "category": "其他",
-      "velocity": 5.94,
+      "velocity": 5.93,
       "is_dark_horse": true,
       "hot_score": 99.2,
       "highlights": [
-        "This repository contains a curated collection of Codex plugin examples.",
-        "plugins/figma for use_figma, Code to Canvas, Code Connect, and design system rules",
-        "plugins/notion for planning, research, meetings, and knowledge capture",
-        "plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging",
-        "plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance"
+        "OpenAI Plugins"
       ],
       "rank": 7,
-      "observed_delta": 907
+      "observed_delta": 1087
     },
     {
       "full_name": "Zaneris/passenger",
@@ -280,7 +254,7 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
       "language_color": "#7355dd",
-      "total_stars": 1974,
+      "total_stars": 1976,
       "forks": 143,
       "stars_1d": 523,
       "stars_7d": null,
@@ -297,18 +271,14 @@
         "开发工具"
       ],
       "category": "AI Agent",
-      "velocity": 26.49,
+      "velocity": 26.47,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led",
-        "Step back debugging, on from the first session: every program you debug records as it runs, so from any stop, an",
-        "A debugger with Hot Reload: your edits put in the running program, the values methods returned, Smart Step Into,",
-        "CPU and memory profiling: call trees, flame graphs, and heap snapshots compared.",
-        "DB Deck, for your databases: SQLite, PostgreSQL, SQL Server, MySQL, MongoDB, Redis, DynamoDB, Azure's and AWS's"
+        "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
       ],
       "rank": 8,
-      "observed_delta": 291
+      "observed_delta": null
     },
     {
       "full_name": "jamwithai/production-agentic-rag-course",
@@ -318,7 +288,7 @@
       "description": "",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 11034,
+      "total_stars": 11042,
       "forks": 2364,
       "stars_1d": 173,
       "stars_7d": null,
@@ -336,15 +306,9 @@
       "velocity": 1.57,
       "is_dark_horse": true,
       "hot_score": 42.5,
-      "highlights": [
-        "This is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques.",
-        "Week 1: Complete infrastructure with Docker, FastAPI, PostgreSQL, OpenSearch, and Airflow",
-        "Week 2: Automated data pipeline fetching and parsing academic papers from arXiv",
-        "Week 3: Production BM25 keyword search with filtering and relevance scoring",
-        "Week 4: Intelligent chunking + hybrid search combining keywords with semantic understanding"
-      ],
+      "highlights": [],
       "rank": 9,
-      "observed_delta": 328
+      "observed_delta": null
     },
     {
       "full_name": "aquasecurity/trivy",
@@ -354,7 +318,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "total_stars": 40584,
+      "total_stars": 40586,
       "forks": 1073,
       "stars_1d": 48,
       "stars_7d": null,
@@ -374,14 +338,10 @@
       "is_dark_horse": false,
       "hot_score": 17.9,
       "highlights": [
-        "Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner.",
-        "Container Image",
-        "Filesystem",
-        "Git Repository (remote)",
-        "Virtual Machine Image"
+        "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
       ],
       "rank": 10,
-      "observed_delta": 269
+      "observed_delta": null
     },
     {
       "full_name": "gofiber/fiber",
@@ -391,8 +351,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "total_stars": 40774,
-      "forks": 2240,
+      "total_stars": 40776,
+      "forks": 2241,
       "stars_1d": 33,
       "stars_7d": null,
       "avatars": [
@@ -411,14 +371,10 @@
       "is_dark_horse": false,
       "hot_score": 14.2,
       "highlights": [
-        "To learn more about Go modules and how they work, you can check out the [Using Go Modules](https://go.dev/blog/using-go-modules) blog post.",
-        "Robust [Routing](https://docs.gofiber.io/guide/routing)",
-        "Serve [Static Files](https://docs.gofiber.io/api/app#static)",
-        "Extreme [Performance](https://docs.gofiber.io/extra/benchmarks)",
-        "[Low Memory](https://docs.gofiber.io/extra/benchmarks) footprint"
+        "⚡️ Express inspired web framework written in Go"
       ],
       "rank": 11,
-      "observed_delta": 288
+      "observed_delta": null
     },
     {
       "full_name": "vllm-project/vllm-ascend",
@@ -428,7 +384,7 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 3411,
+      "total_stars": 3413,
       "forks": 3057,
       "stars_1d": 6,
       "stars_7d": null,
@@ -446,14 +402,10 @@
       "is_dark_horse": false,
       "hot_score": 5.3,
       "highlights": [
-        "| About Ascend | Documentation | Support Matrix | #SIG-Ascend | Users Forum | Weekly Meeting |",
-        "[2025/02] vLLM community officially created [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) repo for running vLLM seamlessly on the Ascend NPU.",
-        "[2024/12] We are working with the vLLM community to support [[RFC]: Hardware pluggable](https://github.com/vllm-project/vllm/issues/11162).",
-        "Hardware: Atlas 800I A2 series, Atlas 800I A3 series, Atlas 300I Duo, 950PR&950DT Products",
-        "OS: Linux"
+        "Community maintained hardware plugin for vLLM on Huawei Ascend"
       ],
       "rank": 12,
-      "observed_delta": 110
+      "observed_delta": null
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -463,8 +415,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 273658,
-      "forks": 62452,
+      "total_stars": 273663,
+      "forks": 62453,
       "stars_1d": null,
       "stars_7d": 4237,
       "avatars": [
@@ -483,14 +435,10 @@
       "is_dark_horse": false,
       "hot_score": 85.4,
       "highlights": [
-        "The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg,",
-        "Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\"",
-        "Bitdefender: Add an exception in the Bitdefender console (Protection > Antivirus > Settings > Manage Exceptions)",
-        "Whitelist the folder, not the file hash — Hermes updates uv and the hash changes every version",
-        "300+ models — pick any of them with /model "
+        "The agent that grows with you"
       ],
       "rank": 13,
-      "observed_delta": 271
+      "observed_delta": 467
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -500,7 +448,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "total_stars": 214900,
+      "total_stars": 214913,
       "forks": 12585,
       "stars_1d": null,
       "stars_7d": 7014,
@@ -521,10 +469,10 @@
       "is_dark_horse": false,
       "hot_score": 100,
       "highlights": [
-        "You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one."
+        "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
       ],
       "rank": 14,
-      "observed_delta": 542
+      "observed_delta": 787
     },
     {
       "full_name": "stablyai/orca",
@@ -534,8 +482,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 189864,
-      "forks": 12241,
+      "total_stars": 189917,
+      "forks": 12246,
       "stars_1d": null,
       "stars_7d": 19863,
       "avatars": [
@@ -554,14 +502,10 @@
       "is_dark_horse": false,
       "hot_score": 100,
       "highlights": [
-        "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.",
-        "[Bot Schedules & Triggers](https://orca.dev/docs/bots#put-it-on-a-schedule): run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
-        "[Bot Memory in Markdown](https://orca.dev/docs/bots/security#what-you-can-review): a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
-        "[Drag Files to Agents](https://orca.dev/docs/editing/file-explorer): drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
-        "[Jump Anywhere](https://orca.dev/docs/model/quick-open): one shortcut jumps to any workspace or tab across every repo and host."
+        "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
       ],
       "rank": 15,
-      "observed_delta": 2003
+      "observed_delta": 2981
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -571,7 +515,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 95277,
+      "total_stars": 95281,
       "forks": 14605,
       "stars_1d": null,
       "stars_7d": 3507,
@@ -592,14 +536,10 @@
       "is_dark_horse": false,
       "hot_score": 76.7,
       "highlights": [
-        "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.",
-        "Curated news feeds across global and regional categories, AI-synthesized into briefs",
-        "Dual map engine — 3D globe (globe.gl) and WebGL flat map (deck.gl) with a shared map-layer catalog",
-        "Panel inventory — concrete panel implementations across specialized variants",
-        "Cross-stream correlation — military, economic, disaster, and escalation signal convergence"
+        "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
       ],
       "rank": 16,
-      "observed_delta": 145
+      "observed_delta": 211
     },
     {
       "full_name": "hindsightai/hindsight",
@@ -609,8 +549,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 74182,
-      "forks": 9180,
+      "total_stars": 74192,
+      "forks": 9181,
       "stars_1d": null,
       "stars_7d": 7890,
       "avatars": [
@@ -629,14 +569,10 @@
       "is_dark_horse": false,
       "hot_score": 100,
       "highlights": [
-        "![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)",
-        "[Memory Performance & Accuracy](#memory-performance--accuracy)",
-        "[Quick Start](#quick-start) — [server](#1-start-a-server) · [clients](#2-connect-a-client) · [platforms](#supported-platforms) · [embedded](#python-embedded-no-server-required)",
-        "[Use Cases](#use-cases)",
-        "[Running in Production](#running-in-production)"
+        "Hindsight: Agent Memory That Learns"
       ],
       "rank": 17,
-      "observed_delta": 292
+      "observed_delta": 395
     },
     {
       "full_name": "mksglu/context-mode",
@@ -646,7 +582,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "total_stars": 41869,
+      "total_stars": 41880,
       "forks": 2761,
       "stars_1d": null,
       "stars_7d": 6499,
@@ -668,14 +604,10 @@
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.",
-        "The plugin is free forever. Use it at home and at work, free of charge, under a source-available license.",
-        "Runs on your machine. The hooks, the sandbox and search run as local processes next to your agent.",
-        "The plugin keeps your data on your machine. Every index lives in ~/.context-mode: one context.db per project.",
-        "Zero telemetry. The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes."
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
       ],
       "rank": 18,
-      "observed_delta": 277
+      "observed_delta": 489
     },
     {
       "full_name": "langbot-app/LangBot",
@@ -685,7 +617,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 25390,
+      "total_stars": 25396,
       "forks": 2351,
       "stars_1d": null,
       "stars_7d": 5035,
@@ -707,14 +639,10 @@
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "Getting started takes three steps: pick a chat app, choose an AI, and send a test message.",
-        "Matrix (can bridge to Signal, WhatsApp and more)",
-        "Mattermost",
-        "WhatsApp (Business Cloud API)",
-        "In the chat apps people already use: Nobody has to switch tools or install a new app, and you manage all chat apps from one dashboard."
+        "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
       ],
       "rank": 19,
-      "observed_delta": 183
+      "observed_delta": 265
     },
     {
       "full_name": "KKKKhazix/khazix-skills",
@@ -724,8 +652,8 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 24017,
-      "forks": 2496,
+      "total_stars": 24022,
+      "forks": 2498,
       "stars_1d": null,
       "stars_7d": 1082,
       "avatars": [
@@ -745,14 +673,10 @@
       "is_dark_horse": false,
       "hot_score": 37.7,
       "highlights": [
-        "中文 · [English](./README.en.md)",
-        "“这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你",
-        "“让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做",
-        "“这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来",
-        "“让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理"
+        "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
       ],
       "rank": 20,
-      "observed_delta": 92
+      "observed_delta": null
     },
     {
       "full_name": "magnitudedev/magnitude",
@@ -762,7 +686,7 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 21365,
+      "total_stars": 21380,
       "forks": 1747,
       "stars_1d": null,
       "stars_7d": 6972,
@@ -782,14 +706,10 @@
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "⭐ Help us reach more developers and grow the Magnitude community. Star this repo!",
-        "macOS: [Apple silicon](https://magnitude.dev/api/installer?os=darwin&arch=arm64&package=dmg) · [Intel](https://magnitude.dev/api/installer?os=darwin&arch=x64&package=dmg)",
-        "Windows: [x64](https://magnitude.dev/api/installer?os=windows&arch=x64&package=windows-exe) · [ARM](https://magnitude.dev/api/installer?os=windows&arch=arm64&package=windows-exe)",
-        "Linux ARM64: [.deb](https://magnitude.dev/api/installer?os=linux&arch=arm64&package=deb) · [.rpm](https://magnitude.dev/api/installer?os=linux&arch=arm64&package=rpm)",
-        "Use your whole machine: streams experts from RAM and SSD, not just your GPU"
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
       ],
       "rank": 21,
-      "observed_delta": 464
+      "observed_delta": 671
     },
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -799,8 +719,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 18805,
-      "forks": 1921,
+      "total_stars": 18826,
+      "forks": 1923,
       "stars_1d": null,
       "stars_7d": 12710,
       "avatars": [
@@ -813,18 +733,14 @@
       "in_weekly": true,
       "tags": [],
       "category": "其他",
-      "velocity": 9.65,
+      "velocity": 9.64,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "> 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。",
-        "稳定版：[v0.15.6](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6)",
-        "体验版：[v0.17.2](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.2)",
-        "Android 手机、Android 平板：均可安装 Android 7.0+ APK，多数设备选 arm64-v8a。平板的大屏布局与交互仍在验证中。",
-        "iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。"
+        "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
       ],
       "rank": 22,
-      "observed_delta": 465
+      "observed_delta": 1021
     },
     {
       "full_name": "RinDig/icm-architect",
@@ -834,7 +750,7 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 13085,
+      "total_stars": 13089,
       "forks": 1060,
       "stars_1d": null,
       "stars_7d": 2534,
@@ -853,14 +769,10 @@
       "is_dark_horse": true,
       "hot_score": 67.8,
       "highlights": [
-        "The workspaces it builds are plain folders and markdown with AGENTS.md as the entry file, the name most agents read by default; tools that look for another name get a one-line pointer to it. Nothing in a workspace depends on one vendor.",
-        "Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)",
-        "Community: [Clief Notes](https://www.skool.com/cliefnotes)",
-        "SKILL.md: the method. Load it first; it routes to the rest.",
-        "references/: the detail, read only when a step needs it."
+        "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
       ],
       "rank": 23,
-      "observed_delta": 204
+      "observed_delta": 258
     },
     {
       "full_name": "PurpleDoubleD/locally-uncensored",
@@ -870,7 +782,7 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 9677,
+      "total_stars": 9682,
       "forks": 1240,
       "stars_1d": null,
       "stars_7d": 3813,
@@ -891,14 +803,10 @@
       "is_dark_horse": true,
       "hot_score": 91.8,
       "highlights": [
-        "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.",
-        "What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source (AGPL-3.0), no account needed for local use.",
-        "Who it is for: anyone who wants local AI without a terminal, Docker or config files, from first try to daily use.",
-        "Your hardware: chat runs on most PCs with 8 GB of RAM. Images want a graphics card with 6 to 8 GB of VRAM, the bigger video models 12 GB or more.",
-        "iPhone: in review at the App Store."
+        "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
       ],
       "rank": 24,
-      "observed_delta": 155
+      "observed_delta": 246
     },
     {
       "full_name": "jesdga95/basalt",
@@ -908,7 +816,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "language_color": "#f34b7d",
-      "total_stars": 7792,
+      "total_stars": 7795,
       "forks": 1252,
       "stars_1d": null,
       "stars_7d": 2714,
@@ -924,18 +832,14 @@
         "大模型/LLM"
       ],
       "category": "大模型/LLM",
-      "velocity": 4.97,
+      "velocity": 4.96,
       "is_dark_horse": true,
       "hot_score": 75.3,
       "highlights": [
-        "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs",
-        "Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) ([platforms](docs/platforms.md)).",
-        "Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) ([Arm64](docs/arm64.md)).",
-        "Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ ([Arm64](docs/arm64.md#windows-on-arm)).",
-        "An NVIDIA driver of the R580 branch or newer, and the CUDA 13 toolkit (or its cuBLAS package): Basalt loads cuBLAS at run time."
+        "Local inference engine optimized for NVIDIA Blackwell"
       ],
       "rank": 25,
-      "observed_delta": 225
+      "observed_delta": 312
     },
     {
       "full_name": "ArnasDon/wacrm",
@@ -965,14 +869,10 @@
       "is_dark_horse": true,
       "hot_score": 38.3,
       "highlights": [
-        "> Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox,",
-        "Shared inbox on the official WhatsApp Business API — multiple",
-        "Contacts + tags + custom fields, CSV import, deduplication.",
-        "Sales pipelines (Kanban) with deals linked to conversations.",
-        "Broadcasts with Meta-approved templates, delivery + read"
+        "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
       ],
       "rank": 26,
-      "observed_delta": 66
+      "observed_delta": null
     },
     {
       "full_name": "MiniMax-AI/minimax-code",
@@ -982,7 +882,7 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 3709,
+      "total_stars": 3711,
       "forks": 439,
       "stars_1d": null,
       "stars_7d": 1071,
@@ -998,16 +898,14 @@
         "大模型/LLM"
       ],
       "category": "大模型/LLM",
-      "velocity": 4.13,
+      "velocity": 4.12,
       "is_dark_horse": true,
       "hot_score": 45.3,
       "highlights": [
-        "| Pillar | What ships in this repository |",
-        "Extensibility: [Authoring a Plugin](docs/plugins/README.md) · [Plugin V1 package format](docs/plugins/package-format-v1.md) · [Hook messages](docs/hooks.md)",
-        "SDKs & ACP: [TypeScript SDK](packages/code-sdk/README.md) · [Python SDK](packages/code-sdk-python/README.md) · [ACP launcher](packages/code-acp/README.md)"
+        "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
       ],
       "rank": 27,
-      "observed_delta": 57
+      "observed_delta": null
     },
     {
       "full_name": "forcedotcom/sf-skills",
@@ -1038,14 +936,10 @@
       "is_dark_horse": true,
       "hot_score": 30.9,
       "highlights": [
-        "Go from a natural-language request to an app deployed in Salesforce. These short demos",
-        "[Salesforce marketplace manifest](.claude-plugin/marketplace.json) — available plugins, descriptions, and source paths",
-        "[Salesforce Development plugin README](plugins/builder/salesforce-development/README.md) — prerequisites, quick start, and component inventory",
-        "[Claude Code plugin documentation](https://code.claude.com/docs/en/plugins) — plugin components and how plugins work",
-        "SKILL.md (required): Instructions and YAML front matter."
+        "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
       ],
       "rank": 28,
-      "observed_delta": 34
+      "observed_delta": 48
     }
   ]
 }
