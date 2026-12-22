@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T06:41:11.037860+00:00",
-  "generated_at_cn": "2026-12-21 14:41",
+  "generated_at": "2026-12-22T07:12:11.160943+00:00",
+  "generated_at_cn": "2026-12-22 15:12",
   "sources": [
     "GitHub Trending · Daily",
     "GitHub Trending · Weekly"
   ],
   "stats": {
     "total_repos": 27,
-    "total_stars_1d": 6913,
-    "total_stars_7d": 90891,
-    "dark_horses": 14,
-    "ai_agents": 11,
+    "total_stars_1d": 12136,
+    "total_stars_7d": 67741,
+    "dark_horses": 20,
+    "ai_agents": 12,
     "categories": {
-      "AI Agent": 11,
-      "大模型/LLM": 10,
-      "开发工具": 5,
-      "效率/生产力": 4,
-      "安全攻防": 3,
-      "数据/数据库": 1
+      "AI Agent": 12,
+      "大模型/LLM": 11,
+      "安全攻防": 4,
+      "开发工具": 4,
+      "数据/数据库": 1,
+      "效率/生产力": 1
     }
   },
   "repos": [
@@ -29,10 +29,10 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 7435,
-      "forks": 486,
-      "stars_1d": 1369,
-      "stars_7d": 4287,
+      "total_stars": 9443,
+      "forks": 595,
+      "stars_1d": 1926,
+      "stars_7d": 6203,
       "avatars": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -45,14 +45,14 @@
         "AI Agent"
       ],
       "category": "AI Agent",
-      "velocity": 18.41,
+      "velocity": 20.4,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
         "This one-minute showcase was made with Studio. The clips are examples of films you can make."
       ],
       "rank": 1,
-      "observed_delta": 1845
+      "observed_delta": 2008
     },
     {
       "full_name": "google/GNM",
@@ -62,9 +62,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 4775,
-      "forks": 421,
-      "stars_1d": 1240,
+      "total_stars": 7274,
+      "forks": 638,
+      "stars_1d": 1839,
       "stars_7d": null,
       "avatars": [
         "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
@@ -76,7 +76,7 @@
       "in_weekly": false,
       "tags": [],
       "category": "其他",
-      "velocity": 25.97,
+      "velocity": 25.28,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
@@ -87,44 +87,7 @@
         "Windows: The PyPI drjit/mitsuba wheels do not bundle LLVM-C.dll."
       ],
       "rank": 2,
-      "observed_delta": 1592
-    },
-    {
-      "full_name": "immich-app/immich",
-      "owner": "immich-app",
-      "name": "immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "total_stars": 123165,
-      "forks": 7995,
-      "stars_1d": 682,
-      "stars_7d": null,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/2740?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/36593685?s=40&v=4"
-      ],
-      "in_daily": true,
-      "in_weekly": false,
-      "tags": [
-        "效率/生产力"
-      ],
-      "category": "效率/生产力",
-      "velocity": 0.55,
-      "is_dark_horse": false,
-      "hot_score": 92.6,
-      "highlights": [
-        "src=\"design/immich-logo-stacked-light.svg\"",
-        "[Documentation](https://docs.immich.app/)",
-        "[About](https://docs.immich.app/overview/introduction)",
-        "[Installation](https://docs.immich.app/install/requirements)",
-        "[Roadmap](https://immich.app/roadmap)"
-      ],
-      "rank": 3,
-      "observed_delta": 727
+      "observed_delta": 2499
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -134,9 +97,9 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 131927,
-      "forks": 14846,
-      "stars_1d": 659,
+      "total_stars": 133605,
+      "forks": 15003,
+      "stars_1d": 1640,
       "stars_7d": null,
       "avatars": [
         "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
@@ -148,29 +111,101 @@
       "in_weekly": false,
       "tags": [],
       "category": "其他",
-      "velocity": 0.5,
+      "velocity": 1.23,
       "is_dark_horse": false,
-      "hot_score": 90.6,
+      "hot_score": 100,
       "highlights": [
         "Create local instrumental tracks or songs with [ACE Music](https://acemusic.ai)",
         "Dictate & transcribe — A floating dictation widget and local transcription",
-        "Narrate & batch — Stories, audiobooks and queued jobs",
-        "Connect & automate — Local API, MCP, reusable recipes and watch folders"
+        "Narrate & batch — Stories, audiobooks and queued jobs"
+      ],
+      "rank": 3,
+      "observed_delta": 1678
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "total_stars": 4379,
+      "forks": 703,
+      "stars_1d": 1134,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/88406357?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "安全攻防"
+      ],
+      "category": "安全攻防",
+      "velocity": 25.9,
+      "is_dark_horse": true,
+      "hot_score": 100,
+      "highlights": [
+        "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.",
+        "Choose a model. Pick one the provider lists, or type a model ID.",
+        "Start the scan. Review the settings and follow the scan's progress.",
+        "Dashboard: project overview, open findings, severity counts, and recent scans.",
+        "Scans: all projects, live activity, agent tasks, coverage, findings, estimated cost, and controls to stop or resume scans."
       ],
       "rank": 4,
-      "observed_delta": null
+      "observed_delta": 1153
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "total_stars": 12785,
+      "forks": 983,
+      "stars_1d": 793,
+      "stars_7d": 2079,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": true,
+      "tags": [
+        "大模型/LLM"
+      ],
+      "category": "大模型/LLM",
+      "velocity": 6.2,
+      "is_dark_horse": true,
+      "hot_score": 100,
+      "highlights": [
+        "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
+        "No bot joins your call. anarlog captures audio directly on your device. Nothing appears in the participant list.",
+        "Your data, in a format you can read. Notes and transcripts live in local SQLite, recordings are local files, and you can export Markdown whenever you want.",
+        "Bring your own AI. Use your own API key with a supported provider, or any OpenAI-compatible local server.",
+        "MIT-licensed. Fork it, audit it, or build it yourself."
+      ],
+      "rank": 5,
+      "observed_delta": 797
     },
     {
       "full_name": "sickn33/agentic-awesome-skills",
       "owner": "sickn33",
       "name": "agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 52993,
-      "forks": 7654,
-      "stars_1d": 613,
+      "total_stars": 53725,
+      "forks": 7729,
+      "stars_1d": 753,
       "stars_7d": null,
       "avatars": [
         "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
@@ -186,125 +221,131 @@
         "开发工具"
       ],
       "category": "AI Agent",
-      "velocity": 1.16,
-      "is_dark_horse": false,
-      "hot_score": 88.1,
-      "highlights": [
-        "Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.",
-        "[Browse the catalog](https://aaskills.tech/core/) by topic or explore the [full index on GitHub](CATALOG.md).",
-        "[Install individual skills](#install-selected-skills-directly) with GitHub CLI and pin them to a release.",
-        "Run AAS Core locally with [Codex](https://aaskills.tech/docs/codex-cli-skills/) or [Claude Code](https://aaskills.tech/docs/claude-code-skills/).",
-        "Name · Agentic Awesome Skills (AAS), formerly Antigravity Awesome Skills."
-      ],
-      "rank": 5,
-      "observed_delta": 724
-    },
-    {
-      "full_name": "fastrepl/anarlog",
-      "owner": "fastrepl",
-      "name": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "total_stars": 11988,
-      "forks": 944,
-      "stars_1d": 533,
-      "stars_7d": null,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4"
-      ],
-      "in_daily": true,
-      "in_weekly": false,
-      "tags": [
-        "大模型/LLM"
-      ],
-      "category": "大模型/LLM",
-      "velocity": 4.45,
-      "is_dark_horse": true,
-      "hot_score": 88.3,
-      "highlights": [
-        "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
-        "No bot joins your call. anarlog captures audio directly on your device. Nothing appears in the participant list.",
-        "Your data, in a format you can read. Notes and transcripts live in local SQLite, recordings are local files, and you can export Markdown whenever you want.",
-        "Bring your own AI. Use your own API key with a supported provider, or any OpenAI-compatible local server.",
-        "MIT-licensed. Fork it, audit it, or build it yourself."
-      ],
-      "rank": 6,
-      "observed_delta": 796
-    },
-    {
-      "full_name": "openhackai/OpenHack",
-      "owner": "openhackai",
-      "name": "OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "total_stars": 3226,
-      "forks": 568,
-      "stars_1d": 511,
-      "stars_7d": null,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/88406357?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "in_daily": true,
-      "in_weekly": false,
-      "tags": [
-        "安全攻防"
-      ],
-      "category": "安全攻防",
-      "velocity": 15.84,
+      "velocity": 1.4,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
-        "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.",
-        "Choose a model. Pick one the provider lists, or type a model ID.",
-        "Start the scan. Review the settings and follow the scan's progress.",
-        "Dashboard: project overview, open findings, severity counts, and recent scans.",
-        "Scans: all projects, live activity, agent tasks, coverage, findings, estimated cost, and controls to stop or resume scans."
+        "Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.",
+        "[Browse the catalog](https://aaskills.tech/core/) by topic or explore the [full index on GitHub](CATALOG.md).",
+        "[Install individual skills](#install-selected-skills-directly) with GitHub CLI and pin them to a release.",
+        "[Choose skills for a project](https://aaskills.tech/docs/choosing-agent-skills/) or [compare writing and marketing workflows](https://aaskills.tech/docs/marketing-skills/).",
+        "Name · Agentic Awesome Skills (AAS), formerly Antigravity Awesome Skills."
+      ],
+      "rank": 6,
+      "observed_delta": 732
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "name": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "total_stars": 12105,
+      "forks": 1846,
+      "stars_1d": 678,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7873740?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38949950?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "大模型/LLM",
+        "安全攻防"
+      ],
+      "category": "大模型/LLM",
+      "velocity": 5.6,
+      "is_dark_horse": true,
+      "hot_score": 100,
+      "highlights": [
+        "*Generative AI Red-teaming & Assessment Kit*",
+        "[generators](https://reference.garak.ai/en/latest/index_generators.html) connect garak to the system you're testing",
+        "[probes](https://reference.garak.ai/en/latest/index_probes.html) send prompts designed to make it fail",
+        "[detectors](https://reference.garak.ai/en/latest/index_detectors.html) check each response for the failure a probe is looking for",
+        "[buffs](https://reference.garak.ai/en/latest/index_buffs.html) change prompts before they're sent, for example by encoding, paraphrasing or translating them"
       ],
       "rank": 7,
       "observed_delta": null
     },
     {
-      "full_name": "google-research/harness2",
-      "owner": "google-research",
-      "name": "harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "total_stars": 31209,
-      "forks": 3096,
-      "stars_1d": 352,
+      "full_name": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "total_stars": 326451,
+      "forks": 47671,
+      "stars_1d": 616,
       "stars_7d": null,
       "avatars": [
-        "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25800973?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/62026044?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49814733?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24193489?s=40&v=4"
       ],
       "in_daily": true,
       "in_weekly": false,
-      "tags": [],
-      "category": "其他",
-      "velocity": 1.13,
+      "tags": [
+        "AI Agent",
+        "大模型/LLM",
+        "安全攻防"
+      ],
+      "category": "AI Agent",
+      "velocity": 0.19,
       "is_dark_horse": false,
-      "hot_score": 63.2,
+      "hot_score": 86.3,
       "highlights": [
-        "Recursive Agent Harnessing for an Open World",
-        "Task-level recursion refines the execution harness for the current task",
-        "Harnessing-level recursion updates a persistent *improvement harness*",
-        "[Video overview](#video-overview)",
-        "[Harness components](#harness-components)"
+        "Use the [guided setup](#install-ecc) or [native plugin commands](#claude-code-details). Both install the same ecc@ecc plugin. Choose one and do not stack a full manual Claude install on top.",
+        "Install Node.js 18 or newer, Git, and Claude Code.",
+        "Open PowerShell from the Windows Start menu.",
+        "Confirm that each prerequisite is available:",
+        "Run the guided installer:"
       ],
       "rank": 8,
+      "observed_delta": null
+    },
+    {
+      "full_name": "MengTo/Skills",
+      "owner": "MengTo",
+      "name": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "total_stars": 12700,
+      "forks": 1368,
+      "stars_1d": 505,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/267193182?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "AI Agent",
+        "大模型/LLM"
+      ],
+      "category": "AI Agent",
+      "velocity": 3.98,
+      "is_dark_horse": true,
+      "hot_score": 84.6,
+      "highlights": [
+        "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.",
+        "[Build a cyberpunk room](agent-skills/3d/build-a-cyberpunk-room/SKILL.md) — Light the desk with a warm lamp and the cool glow of a passing train.",
+        "[Build readable 3D books](agent-skills/3d/build-readable-3d-books/SKILL.md) — Pick up a book and turn its pages without stretching the print.",
+        "[Inspect a game cartridge](agent-skills/3d/inspect-game-cartridges/SKILL.md) — Lift a cartridge from the shelf, rotate it 360° and put it back in its slot.",
+        "[Model retro consoles](agent-skills/3d/model-retro-consoles/SKILL.md) — Recreate worn plastic, curved controller cables and a beige Pentium PC with a CRT monitor."
+      ],
+      "rank": 9,
       "observed_delta": null
     },
     {
@@ -315,9 +356,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "total_stars": 959,
-      "forks": 339,
-      "stars_1d": 327,
+      "total_stars": 1272,
+      "forks": 370,
+      "stars_1d": 471,
       "stars_7d": null,
       "avatars": [
         "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
@@ -334,7 +375,7 @@
         "数据/数据库"
       ],
       "category": "AI Agent",
-      "velocity": 34.1,
+      "velocity": 37.03,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
@@ -344,83 +385,8 @@
         "Traceable answers — preserve source, chunk, claim, citation, and evidence identity through retrieval and agent execution.",
         "Reproducible behavior — use deterministic query plans, receipts, migration records, and runtime diagnostics to make results inspectable."
       ],
-      "rank": 9,
-      "observed_delta": 437
-    },
-    {
-      "full_name": "antirez/ds4",
-      "owner": "antirez",
-      "name": "ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "language": "C",
-      "language_color": "#555555",
-      "total_stars": 25129,
-      "forks": 2460,
-      "stars_1d": 202,
-      "stars_7d": null,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6874658?s=40&v=4"
-      ],
-      "in_daily": true,
-      "in_weekly": false,
-      "tags": [
-        "大模型/LLM"
-      ],
-      "category": "大模型/LLM",
-      "velocity": 0.8,
-      "is_dark_horse": false,
-      "hot_score": 44.8,
-      "highlights": [
-        "DwarfStar aims to be the best way to run a few excellent large",
-        "ROCm on Strix Halo systems such as the Framework Desktop.",
-        "You can also use pipeline paralellism to glue together multiple systems to sum their RAM and run larger models.",
-        "Capable open-weight models now fit on high-end personal machines.",
-        "DeepSeek V4 Flash and PRO, GLM 5.2, tolerate aggressive routed-expert quantization."
-      ],
       "rank": 10,
-      "observed_delta": 225
-    },
-    {
-      "full_name": "SnailSploit/Claude-Red",
-      "owner": "SnailSploit",
-      "name": "Claude-Red",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "total_stars": 13103,
-      "forks": 1853,
-      "stars_1d": 188,
-      "stars_7d": null,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/95986478?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/90972683?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/130660521?s=40&v=4"
-      ],
-      "in_daily": true,
-      "in_weekly": false,
-      "tags": [
-        "大模型/LLM",
-        "开发工具",
-        "安全攻防"
-      ],
-      "category": "大模型/LLM",
-      "velocity": 1.43,
-      "is_dark_horse": true,
-      "hot_score": 44.3,
-      "highlights": [
-        "![claude-red banner](/assets/banner.png)",
-        "Author: [Kai Aizen](https://snailsploit.com) (SnailSploit) — GenAI security research",
-        "Original Checklists: [Sahar Shlichov](https://github.com/sahar042/offensive-checklist) — the offensive checklist collection that many of these skills build on",
-        "Community: Pull requests and feedback that keep the library aligned with the evolving threat landscape"
-      ],
-      "rank": 11,
-      "observed_delta": null
+      "observed_delta": 313
     },
     {
       "full_name": "1jehuang/jcode",
@@ -430,9 +396,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 23194,
-      "forks": 2738,
-      "stars_1d": 180,
+      "total_stars": 23539,
+      "forks": 2765,
+      "stars_1d": 442,
       "stars_7d": null,
       "avatars": [
         "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -447,34 +413,70 @@
         "效率/生产力"
       ],
       "category": "AI Agent",
-      "velocity": 0.78,
-      "is_dark_horse": false,
-      "hot_score": 41.7,
+      "velocity": 1.88,
+      "is_dark_horse": true,
+      "hot_score": 74.0,
       "highlights": [
         "Run agents in parallel with one shared background process.",
         "[Token optimization](docs/HARNESS.md#token-optimization)",
         "[KV cache](docs/HARNESS.md#kv-cache)",
         "[Hill-climbable measurements](docs/HARNESS.md#hill-climbable-measurements)"
       ],
+      "rank": 11,
+      "observed_delta": 345
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "total_stars": 11803,
+      "forks": 1273,
+      "stars_1d": 396,
+      "stars_7d": 830,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/91060732?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": true,
+      "tags": [
+        "大模型/LLM"
+      ],
+      "category": "大模型/LLM",
+      "velocity": 3.36,
+      "is_dark_horse": true,
+      "hot_score": 72.7,
+      "highlights": [
+        "Additional component documentation can be found under src/.",
+        "Performance and Usability",
+        "Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+        "Diverse Workloads",
+        "Data Preparation: Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently."
+      ],
       "rank": 12,
       "observed_delta": null
     },
     {
-      "full_name": "ag-ui-protocol/ag-ui",
-      "owner": "ag-ui-protocol",
-      "name": "ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "total_stars": 23507,
-      "forks": 2072,
-      "stars_1d": 57,
+      "full_name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "total_stars": 41936,
+      "forks": 6717,
+      "stars_1d": 311,
       "stars_7d": null,
       "avatars": [
-        "https://avatars.githubusercontent.com/u/11162004?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/215433208?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/247775?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
       "in_daily": true,
@@ -483,17 +485,160 @@
         "AI Agent"
       ],
       "category": "AI Agent",
-      "velocity": 0.24,
+      "velocity": 0.74,
       "is_dark_horse": false,
-      "hot_score": 20.2,
+      "hot_score": 57.8,
       "highlights": [
-        "[Docs](https://docs.ag-ui.com) · [Examples](https://dojo.ag-ui.com) · [Spec](https://docs.ag-ui.com/spec/1.0) · [Discord](https://discord.gg/Jd3FzfdJa8)",
-        "Partners: [LangChain](https://docs.copilotkit.ai/langgraph/) · [CrewAI](https://docs.copilotkit.ai/crewai-flows)",
-        "Specs: [Oracle Agent Spec](https://go.copilotkit.ai/copilotkit-oracle-docs)",
-        "Deployment: [Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-agui.html)",
-        "Questions and ideas: [Discord](https://discord.gg/Jd3FzfdJa8) and [GitHub Discussions](https://github.com/ag-ui-protocol/ag-ui/discussions)"
+        "🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank, built with Game-Anything.",
+        "2026-12-19 🚀 [v0.1.21](https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21) — A rebuilt research and trading engine. pip install -U vibe-trading-ai==0.1.21",
+        "[The cleanup is complete. External pull requests are welcome again.](CONTRIBUTING.md)",
+        "2026-12-16 🔔 Get results after closing the browser and export the exact report you reviewed",
+        "[Guided setup](guides/cli-and-api.md#web-ui-settings) — Choose a model first, then configure data sources, brokers and notifications as needed."
       ],
       "rank": 13,
+      "observed_delta": null
+    },
+    {
+      "full_name": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "total_stars": 13695,
+      "forks": 614,
+      "stars_1d": 221,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/5497873?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/826656?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "开发工具"
+      ],
+      "category": "开发工具",
+      "velocity": 1.61,
+      "is_dark_horse": true,
+      "hot_score": 49.0,
+      "highlights": [
+        "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs."
+      ],
+      "rank": 14,
+      "observed_delta": null
+    },
+    {
+      "full_name": "HuskerMinion/techo5",
+      "owner": "HuskerMinion",
+      "name": "techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "total_stars": 1829,
+      "forks": 229,
+      "stars_1d": 159,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/28571744?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11352538?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54080913?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/259990?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [],
+      "category": "其他",
+      "velocity": 8.69,
+      "is_dark_horse": true,
+      "hot_score": 56.2,
+      "highlights": [
+        "TECHO5 turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices.",
+        "A Home Assistant voice satellite. Two wake words at once, each with its own assistant. Eleven",
+        "No Amazon. No Alexa, no Amazon account, no Amazon cloud. Voice and control keep working with the",
+        "A useful screen. Clock and weather, now playing with cover art and lyrics, your Home Assistant",
+        "Music. Music Assistant (Sendspin), AirPlay 2, Spotify Connect, DLNA, Bluetooth and internet"
+      ],
+      "rank": 15,
+      "observed_delta": null
+    },
+    {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "name": "daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "total_stars": 78355,
+      "forks": 60299,
+      "stars_1d": 137,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/176381099?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/56824280?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/30621586?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "大模型/LLM"
+      ],
+      "category": "大模型/LLM",
+      "velocity": 0.17,
+      "is_dark_horse": false,
+      "hot_score": 34.2,
+      "highlights": [
+        "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱",
+        "支持均线金叉、缠论、波浪理论、多头趋势、热点题材、事件驱动、成长质量、预期重估等内置策略",
+        "支持实时行情、K 线、技术指标、新闻和风险信息调用",
+        "支持多轮追问、会话导出、发送到通知渠道和后台执行",
+        "支持自定义策略文件与多 Agent 编排（实验性）"
+      ],
+      "rank": 16,
+      "observed_delta": null
+    },
+    {
+      "full_name": "scenario-labs/skills",
+      "owner": "scenario-labs",
+      "name": "skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "total_stars": 5854,
+      "forks": 546,
+      "stars_1d": 115,
+      "stars_7d": null,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/1057302?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/354409316?s=40&v=4"
+      ],
+      "in_daily": true,
+      "in_weekly": false,
+      "tags": [
+        "AI Agent",
+        "大模型/LLM"
+      ],
+      "category": "AI Agent",
+      "velocity": 1.96,
+      "is_dark_horse": true,
+      "hot_score": 34.6,
+      "highlights": [
+        "Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how",
+        "To learn that a skill changed, watch this repository's releases (Watch, then Custom, then Releases",
+        "To pull the changes, run npx skills update where you installed, or re-run your original",
+        "To stay on a reviewed state, pin the install (see [Install](#install)).",
+        "\"Generate four style-matched potion icons with transparent backgrounds for my RPG inventory\""
+      ],
+      "rank": 17,
       "observed_delta": null
     },
     {
@@ -504,10 +649,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "total_stars": 354047,
-      "forks": 30010,
+      "total_stars": 354895,
+      "forks": 30046,
       "stars_1d": null,
-      "stars_7d": 7773,
+      "stars_7d": 7815,
       "avatars": [
         "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -528,8 +673,8 @@
         "Ask you where you want to save any docs we create",
         "[/grill-me](./skills/productivity/grill-me/SKILL.md) - for non-code uses"
       ],
-      "rank": 14,
-      "observed_delta": 835
+      "rank": 18,
+      "observed_delta": 848
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -539,10 +684,10 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 274971,
-      "forks": 62865,
+      "total_stars": 275310,
+      "forks": 62979,
       "stars_1d": null,
-      "stars_7d": 3706,
+      "stars_7d": 3412,
       "avatars": [
         "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
         "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
@@ -555,9 +700,9 @@
         "AI Agent"
       ],
       "category": "AI Agent",
-      "velocity": 0.19,
+      "velocity": 0.18,
       "is_dark_horse": false,
-      "hot_score": 78.5,
+      "hot_score": 74.6,
       "highlights": [
         "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.",
         "Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\"",
@@ -565,45 +710,8 @@
         "Whitelist the folder, not the file hash — Hermes updates uv and the hash changes every version",
         "300+ models — pick any of them with /model "
       ],
-      "rank": 15,
-      "observed_delta": 327
-    },
-    {
-      "full_name": "stablyai/orca",
-      "owner": "stablyai",
-      "name": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "total_stars": 200018,
-      "forks": 12964,
-      "stars_1d": null,
-      "stars_7d": 19558,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4"
-      ],
-      "in_daily": false,
-      "in_weekly": true,
-      "tags": [
-        "大模型/LLM"
-      ],
-      "category": "大模型/LLM",
-      "velocity": 1.4,
-      "is_dark_horse": false,
-      "hot_score": 100,
-      "highlights": [
-        "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.",
-        "[Bot Schedules & Triggers](https://orca.dev/docs/bots#put-it-on-a-schedule): run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
-        "[Bot Memory in Markdown](https://orca.dev/docs/bots/security#what-you-can-review): a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
-        "[Drag Files to Agents](https://orca.dev/docs/editing/file-explorer): drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
-        "[Jump Anywhere](https://orca.dev/docs/model/quick-open): one shortcut jumps to any workspace or tab across every repo and host."
-      ],
-      "rank": 16,
-      "observed_delta": 2845
+      "rank": 19,
+      "observed_delta": 339
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -613,10 +721,10 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "language_color": "#e34c26",
-      "total_stars": 74547,
-      "forks": 7220,
+      "total_stars": 74924,
+      "forks": 7250,
       "stars_1d": null,
-      "stars_7d": 4495,
+      "stars_7d": 4857,
       "avatars": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -630,9 +738,9 @@
         "大模型/LLM"
       ],
       "category": "AI Agent",
-      "velocity": 0.86,
+      "velocity": 0.92,
       "is_dark_horse": false,
-      "hot_score": 90.0,
+      "hot_score": 94.4,
       "highlights": [
         "from vibe coding to agentic engineering - practice makes claude perfect",
         "[RPI](development-workflows/rpi/rpi-workflow.md) [![Implemented](!/tags/implemented.svg)](development-workflows/rpi/rpi-workflow.md)",
@@ -640,82 +748,8 @@
         "[Andrej Karpathy (Founding Member, OpenAI) Workflow](https://x.com/karpathy/status/2015883857489522876)",
         "[Peter Steinberger (Creator of OpenClaw) Workflow](https://youtu.be/8lF7HmQ_RgY?t=2582)"
       ],
-      "rank": 17,
-      "observed_delta": 410
-    },
-    {
-      "full_name": "shiyu-coder/Kronos",
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "total_stars": 50428,
-      "forks": 8273,
-      "stars_1d": null,
-      "stars_7d": 1507,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/54936491?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/18326516?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1777564?s=40&v=4"
-      ],
-      "in_daily": false,
-      "in_weekly": true,
-      "tags": [],
-      "category": "其他",
-      "velocity": 0.43,
-      "is_dark_horse": false,
-      "hot_score": 45.6,
-      "highlights": [
-        "> Kronos is the first open-source foundation model for financial candlesticks (K-lines),",
-        "🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026.",
-        "🚩 [2025.08.17] We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks.",
-        "🚩 [2025.08.02] Our paper is now available on [arXiv](https://arxiv.org/abs/2508.02739)!",
-        "A specialized tokenizer first quantizes continuous, multi-dimensional K-line data (OHLCV) into hierarchical discrete tokens."
-      ],
-      "rank": 18,
-      "observed_delta": 111
-    },
-    {
-      "full_name": "mksglu/context-mode",
-      "owner": "mksglu",
-      "name": "context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "language_color": "#f1e05a",
-      "total_stars": 43389,
-      "forks": 2858,
-      "stars_1d": null,
-      "stars_7d": 4725,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/380338?s=40&v=4"
-      ],
-      "in_daily": false,
-      "in_weekly": true,
-      "tags": [
-        "AI Agent",
-        "大模型/LLM",
-        "开发工具"
-      ],
-      "category": "AI Agent",
-      "velocity": 1.56,
-      "is_dark_horse": true,
-      "hot_score": 94.3,
-      "highlights": [
-        "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.",
-        "The plugin is free forever. Use it at home and at work, free of charge, under a source-available license.",
-        "Runs on your machine. The hooks, the sandbox and search run as local processes next to your agent.",
-        "The plugin keeps your data on your machine. Every index lives in ~/.context-mode: one context.db per project.",
-        "Zero telemetry. The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes."
-      ],
-      "rank": 19,
-      "observed_delta": 430
+      "rank": 20,
+      "observed_delta": 377
     },
     {
       "full_name": "Ray-lea/Argus",
@@ -725,10 +759,10 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 29821,
-      "forks": 996,
+      "total_stars": 31707,
+      "forks": 1059,
       "stars_1d": null,
-      "stars_7d": 11319,
+      "stars_7d": 11237,
       "avatars": [
         "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -739,7 +773,7 @@
       "in_weekly": true,
       "tags": [],
       "category": "其他",
-      "velocity": 5.42,
+      "velocity": 5.06,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
@@ -749,47 +783,8 @@
         "Rust stable-x86_64-pc-windows-msvc 或 stable-aarch64-pc-windows-msvc 工具链（1.100.0 及以上）",
         "Node.js 26.15.0 及以上的 26.x 版本（亦支持 24.24.0 及以上的 24.x LTS）与 pnpm 12.30.1"
       ],
-      "rank": 20,
-      "observed_delta": 1899
-    },
-    {
-      "full_name": "langbot-app/LangBot",
-      "owner": "langbot-app",
-      "name": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "total_stars": 26421,
-      "forks": 2471,
-      "stars_1d": null,
-      "stars_7d": 1952,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "in_daily": false,
-      "in_weekly": true,
-      "tags": [
-        "AI Agent",
-        "大模型/LLM",
-        "效率/生产力"
-      ],
-      "category": "AI Agent",
-      "velocity": 1.05,
-      "is_dark_horse": false,
-      "hot_score": 54.7,
-      "highlights": [
-        "Getting started takes three steps: pick a chat app, choose an AI, and send a test message.",
-        "Matrix (can bridge to Signal, WhatsApp and more)",
-        "Mattermost",
-        "WhatsApp (Business Cloud API)",
-        "In the chat apps people already use: Nobody has to switch tools or install a new app, and you manage all chat apps from one dashboard."
-      ],
       "rank": 21,
-      "observed_delta": 296
+      "observed_delta": 1886
     },
     {
       "full_name": "magnitudedev/magnitude",
@@ -799,10 +794,10 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "total_stars": 23505,
-      "forks": 1980,
+      "total_stars": 24003,
+      "forks": 2010,
       "stars_1d": null,
-      "stars_7d": 4510,
+      "stars_7d": 4335,
       "avatars": [
         "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
         "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
@@ -815,9 +810,9 @@
         "大模型/LLM"
       ],
       "category": "大模型/LLM",
-      "velocity": 2.74,
+      "velocity": 2.58,
       "is_dark_horse": true,
-      "hot_score": 94.3,
+      "hot_score": 91.8,
       "highlights": [
         "⭐ Help us reach more developers and grow the Magnitude community. Star this repo!",
         "macOS: [Apple silicon](https://magnitude.dev/api/installer?os=darwin&arch=arm64&package=dmg) · [Intel](https://magnitude.dev/api/installer?os=darwin&arch=x64&package=dmg)",
@@ -826,7 +821,7 @@
         "Use your whole machine: streams experts from RAM and SSD, not just your GPU"
       ],
       "rank": 22,
-      "observed_delta": 468
+      "observed_delta": 498
     },
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -836,10 +831,10 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "total_stars": 22076,
-      "forks": 2192,
+      "total_stars": 23934,
+      "forks": 2344,
       "stars_1d": null,
-      "stars_7d": 10070,
+      "stars_7d": 9060,
       "avatars": [
         "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
         "https://avatars.githubusercontent.com/u/160712409?s=40&v=4",
@@ -850,18 +845,18 @@
       "in_weekly": true,
       "tags": [],
       "category": "其他",
-      "velocity": 6.51,
+      "velocity": 5.41,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
         "> 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。",
-        "稳定版：[v0.15.6](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6)",
-        "体验版：[v0.17.5](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5)",
+        "稳定版：[v0.18.0](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.0)",
+        "体验版：[v0.17.6](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.6)",
         "Android 手机、Android 平板：均可安装 Android 7.0+ APK，多数设备选 arm64-v8a。平板的大屏布局与交互仍在验证中。",
         "iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。"
       ],
       "rank": 23,
-      "observed_delta": 1556
+      "observed_delta": 1858
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -871,10 +866,10 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 21264,
-      "forks": 3581,
+      "total_stars": 22094,
+      "forks": 3724,
       "stars_1d": null,
-      "stars_7d": 9491,
+      "stars_7d": 8514,
       "avatars": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -888,7 +883,7 @@
         "安全攻防"
       ],
       "category": "AI Agent",
-      "velocity": 6.37,
+      "velocity": 5.5,
       "is_dark_horse": true,
       "hot_score": 100,
       "highlights": [
@@ -899,7 +894,42 @@
         "[Comparison vs other AI pentest agents (Strix, PentestGPT, MAPTA, Cyber-AutoAgent, XBOW commercial, …)](docs/benchmark-comparison.md)"
       ],
       "rank": 24,
-      "observed_delta": 600
+      "observed_delta": 830
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "total_stars": 15633,
+      "forks": 2626,
+      "stars_1d": null,
+      "stars_7d": 3261,
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/87152661?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54669067?s=40&v=4"
+      ],
+      "in_daily": false,
+      "in_weekly": true,
+      "tags": [],
+      "category": "其他",
+      "velocity": 2.97,
+      "is_dark_horse": true,
+      "hot_score": 78.6,
+      "highlights": [
+        "Play on existing worlds and servers.",
+        "Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.",
+        "Multiplayer: play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.",
+        "Beyond vanilla: terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.",
+        "Dedicated server: Server software for high performance, low memory usage, and near instant startup. See [the server benchmark](docs/performance/server-benchmarks.md)."
+      ],
+      "rank": 25,
+      "observed_delta": null
     },
     {
       "full_name": "openai/plugins",
@@ -909,10 +939,10 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "total_stars": 12502,
-      "forks": 1462,
+      "total_stars": 12669,
+      "forks": 1485,
       "stars_1d": null,
-      "stars_7d": 3746,
+      "stars_7d": 3891,
       "avatars": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -923,9 +953,9 @@
       "in_weekly": true,
       "tags": [],
       "category": "其他",
-      "velocity": 4.28,
+      "velocity": 4.38,
       "is_dark_horse": true,
-      "hot_score": 88.1,
+      "hot_score": 90.1,
       "highlights": [
         "This repository contains a curated collection of Codex plugin examples.",
         "plugins/figma for use_figma, Code to Canvas, Code Connect, and design system rules",
@@ -933,8 +963,8 @@
         "plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging",
         "plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance"
       ],
-      "rank": 25,
-      "observed_delta": 195
+      "rank": 26,
+      "observed_delta": 167
     },
     {
       "full_name": "google-gemini/gemini-skills",
@@ -944,10 +974,10 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "language_color": "#3572A5",
-      "total_stars": 7497,
-      "forks": 743,
+      "total_stars": 7655,
+      "forks": 762,
       "stars_1d": null,
-      "stars_7d": 2090,
+      "stars_7d": 2247,
       "avatars": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -961,51 +991,14 @@
         "开发工具"
       ],
       "category": "AI Agent",
-      "velocity": 3.97,
+      "velocity": 4.19,
       "is_dark_horse": true,
-      "hot_score": 63.5,
+      "hot_score": 66.5,
       "highlights": [
         "A library of skills for the Gemini API, SDK and model interactions."
       ],
-      "rank": 26,
-      "observed_delta": 302
-    },
-    {
-      "full_name": "abhinavxd/libredesk",
-      "owner": "abhinavxd",
-      "name": "libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "total_stars": 5639,
-      "forks": 522,
-      "stars_1d": null,
-      "stars_7d": 1662,
-      "avatars": [
-        "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/95222913?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/671734?s=40&v=4"
-      ],
-      "in_daily": false,
-      "in_weekly": true,
-      "tags": [
-        "效率/生产力"
-      ],
-      "category": "效率/生产力",
-      "velocity": 4.2,
-      "is_dark_horse": true,
-      "hot_score": 56.7,
-      "highlights": [
-        "media=\"(prefers-color-scheme: dark)\"",
-        "Shared inbox: Handle email, live chat, and WhatsApp conversations in one place.",
-        "Live chat: Add a real-time chat widget to your website.",
-        "WhatsApp: Connect a number through the Meta Cloud API.",
-        "Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search."
-      ],
       "rank": 27,
-      "observed_delta": null
+      "observed_delta": 158
     }
   ]
 }
